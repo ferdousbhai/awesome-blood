@@ -832,6 +832,12 @@
       "description": "An experimental Temporal SDK: write workflows in Blood and connect directly over gRPC."
     },
     {
+      "name": "totem",
+      "category": "Libraries",
+      "url": "https://github.com/neiii/blood-totem",
+      "description": "An unofficial port of TOTEMui: 13 inputs and 31 readouts for native windows, including faders, encoders, meters and scopes, drawn with Blood's ui package."
+    },
+    {
       "name": "uap-blood",
       "category": "Libraries",
       "url": "https://github.com/Siemko/uap-blood",
