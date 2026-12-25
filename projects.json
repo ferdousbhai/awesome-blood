@@ -296,6 +296,13 @@
       "description": "A public transport journey planner that runs locally on GTFS timetables."
     },
     {
+      "name": "Omashop",
+      "category": "Programs",
+      "subcategory": "Productivity",
+      "url": "https://github.com/ferdousbhai/omashop",
+      "description": "A native shopping app and CLI for Linux (Vulkan) and macOS (Metal) featuring 100 vetted animal-free picks, clipboard and screen-snip visual search across Shopify Global Catalog, local price-drop and delivery alerts, and native Shop checkout."
+    },
+    {
       "name": "PipeDown",
       "category": "Programs",
       "subcategory": "Productivity",
